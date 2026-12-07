@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Стопка цветных блоков на тёмном «экране». Все контуры одного направления обхода (fillType на API 23 нет). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF1B1D24"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <!-- падающая фигура (уголок) -->
+    <path android:fillColor="#FFFFB33C"
+        android:pathData="M25,7h6v6h-6zM25,14h6v6h-6zM32,14h6v6h-6z" />
+    <!-- нижний ряд -->
+    <path android:fillColor="#FF4FC3F7"
+        android:pathData="M8,35h6v6h-6zM15,35h6v6h-6z" />
+    <path android:fillColor="#FFEF5350"
+        android:pathData="M22,35h6v6h-6zM29,35h6v6h-6zM29,28h6v6h-6z" />
+    <path android:fillColor="#FF66BB6A"
+        android:pathData="M8,28h6v6h-6zM15,28h6v6h-6zM15,21h6v6h-6z" />
+    <path android:fillColor="#FFAB7DF6"
+        android:pathData="M36,35h6v6h-6zM36,28h6v6h-6z" />
+</vector>

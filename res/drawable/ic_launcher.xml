@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Четыре игровые плитки: 2048, тетромино, змейка и D-pad. Без fillType — его нет на API 23. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF1B1D24"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+
+    <path android:fillColor="#FFEDC22E"
+        android:pathData="M9,7h11a2,2 0 0 1 2,2v11a2,2 0 0 1 -2,2h-11a2,2 0 0 1 -2,-2v-11a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FF3C3A32" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M11,12l2,-2h3l2,2v2l-6,5h6" />
+
+    <path android:fillColor="#FF4FC3F7"
+        android:pathData="M28,7h11a2,2 0 0 1 2,2v11a2,2 0 0 1 -2,2h-11a2,2 0 0 1 -2,-2v-11a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#FF1B1D24"
+        android:pathData="M29,10h3v3h-3zM32,10h3v3h-3zM35,10h3v3h-3zM32,13h3v3h-3zM32,16h3v3h-3z" />
+
+    <path android:fillColor="#FFAEBF8E"
+        android:pathData="M9,26h11a2,2 0 0 1 2,2v11a2,2 0 0 1 -2,2h-11a2,2 0 0 1 -2,-2v-11a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#FF1E2A14"
+        android:pathData="M10,29h3v3h-3zM13,29h3v3h-3zM13,32h3v3h-3zM16,32h3v3h-3zM16,35h3v3h-3zM19,29h2v2h-2z" />
+
+    <path android:fillColor="#FFAB7DF6"
+        android:pathData="M28,26h11a2,2 0 0 1 2,2v11a2,2 0 0 1 -2,2h-11a2,2 0 0 1 -2,-2v-11a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#FF1B1D24"
+        android:pathData="M32,29h4v3h3v4h-3v3h-4v-3h-3v-4h3z" />
+</vector>

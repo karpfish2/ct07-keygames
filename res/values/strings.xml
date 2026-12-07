@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Игры</string>
+    <string name="game_2048">2048</string>
+    <string name="game_blocks">Блоки</string>
+    <string name="game_snake">Змейка</string>
+</resources>
