@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Птица между двумя трубами на небесном фоне. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF4EC0CA"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <path android:fillColor="#FF2E7D32"
+        android:pathData="M32,0h10v20h-10zM30,15h14v6h-14zM32,32h10v16h-10zM30,31h14v6h-14z" />
+    <path android:fillColor="#FF5DBB63"
+        android:pathData="M34,0h6v15h-6zM34,21h6v10h-6zM34,37h6v11h-6z" />
+    <path android:fillColor="#FFFFD54F"
+        android:pathData="M11,26a7,6 0 1 0 14,0a7,6 0 1 0 -14,0" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M20,22h4v4h-4zM10,25h9v5h-9z" />
+    <path android:fillColor="#FF202124"
+        android:pathData="M22,23h2v2h-2z" />
+    <path android:fillColor="#FFFF8F00"
+        android:pathData="M24,27h6v4h-6z" />
+</vector>

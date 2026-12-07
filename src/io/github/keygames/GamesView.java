@@ -9,13 +9,15 @@ import android.graphics.drawable.Drawable;
 import android.util.DisplayMetrics;
 import android.view.View;
 
-/** Весь экран выбора рисует один View: заголовок, три карточки и подписи софт-клавиш. */
+/** Весь экран выбора рисует один View: заголовок, карточки игр и подписи софт-клавиш. */
 final class GamesView extends View {
-    private static final String[] TITLES = {"2048", "Блоки", "Змейка"};
-    private static final String[] DESCRIPTIONS = {"соедини плитки", "тетрис 10×20", "ретро-ЖК"};
+    private static final String[] TITLES = {"2048", "Блоки", "Змейка", "Дино", "Flappy Bird"};
+    private static final String[] DESCRIPTIONS = {
+            "соедини плитки", "тетрис 10×20", "ретро-ЖК", "раннер Google", "порхай между труб"
+    };
 
     int sel;
-    final int[] records = new int[3];
+    final int[] records = new int[5];
 
     private final float d, sp;
     private final Drawable[] icons;
@@ -35,6 +37,8 @@ final class GamesView extends View {
                 c.getResources().getDrawable(R.drawable.ic_2048),
                 c.getResources().getDrawable(R.drawable.ic_blocks),
                 c.getResources().getDrawable(R.drawable.ic_snake),
+                c.getResources().getDrawable(R.drawable.ic_dino),
+                c.getResources().getDrawable(R.drawable.ic_flappy),
         };
         setSeed(4);
     }
@@ -53,10 +57,11 @@ final class GamesView extends View {
         m = Math.max(4, Math.round(8 * d));
         softH = Math.round(Math.max(30 * d, 15 * sp * 1.6f));
         int headerH = Math.round(58 * d);
-        gap = Math.max(3, Math.round(8 * d));
+        gap = Math.max(2, Math.round((TITLES.length > 3 ? 5 : 8) * d));
         top = headerH + m;
         int bottom = h - softH - m;
-        cardH = Math.max(Math.round(52 * d), (bottom - top - 2 * gap) / TITLES.length);
+        cardH = Math.max(Math.round(52 * d),
+                (bottom - top - (TITLES.length - 1) * gap) / TITLES.length);
     }
 
     private void roundRect(Canvas c, float l, float t, float r, float b, float radius, int color) {
@@ -83,7 +88,7 @@ final class GamesView extends View {
         text.setTypeface(Typeface.DEFAULT);
         text.setTextSize(14 * sp);
         text.setColor(colors.onSurfaceVariant);
-        c.drawText("CT07 · выбери игру", m, m + 43 * sp, text);
+        c.drawText("CT07 · 5 игр", m, m + 43 * sp, text);
     }
 
     private void drawCard(Canvas c, int i) {
@@ -134,7 +139,7 @@ final class GamesView extends View {
         text.setColor(colors.onSurfaceVariant);
         float base = sy + (softH + text.getTextSize() * 0.7f) / 2f;
         text.setTextAlign(Paint.Align.LEFT);
-        c.drawText("1–3", m, base, text);
+        c.drawText("1–5", m, base, text);
         text.setTextAlign(Paint.Align.CENTER);
         c.drawText("OK — играть", w / 2f, base, text);
         text.setTextAlign(Paint.Align.RIGHT);

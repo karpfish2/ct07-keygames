@@ -60,6 +60,28 @@
             android:windowSoftInputMode="adjustNothing"
             android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout|smallestScreenSize|mcc|mnc|uiMode" />
 
+        <activity
+            android:name=".DinoActivity"
+            android:label="@string/game_dino"
+            android:icon="@drawable/ic_dino"
+            android:theme="@style/Theme.KeyDino"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="nosensor"
+            android:windowSoftInputMode="adjustNothing"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout|smallestScreenSize|mcc|mnc|uiMode" />
+
+        <activity
+            android:name=".FlappyActivity"
+            android:label="@string/game_flappy"
+            android:icon="@drawable/ic_flappy"
+            android:theme="@style/Theme.KeyFlappy"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="nosensor"
+            android:windowSoftInputMode="adjustNothing"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout|smallestScreenSize|mcc|mnc|uiMode" />
+
         <!-- После обновления сразу убрать пакет из «режима мыши» прошивки. -->
         <receiver android:name=".MouseMode$UpdateReceiver" android:exported="false">
             <intent-filter>

@@ -10,8 +10,8 @@ import android.provider.Settings;
 import android.view.KeyEvent;
 
 /**
- * Сборник игр для кнопочного CT07: после запуска показывает три карточки.
- * Стрелки — выбор, OK/зелёная/левая софт — играть, 1/2/3 — сразу открыть игру,
+ * Сборник игр для кнопочного CT07: после запуска показывает пять карточек.
+ * Стрелки — выбор, OK/зелёная/левая софт — играть, 1/2/3/4/5 — сразу открыть игру,
  * правая софт/BACK — выйти. Каждая игра остаётся отдельной Activity в этом же APK;
  * её «К играм» просто завершает Activity и возвращает сюда.
  */
@@ -20,6 +20,8 @@ public final class GamesActivity extends Activity {
             "io.github.key2048.Game2048Activity",
             "io.github.keyblocks.BlocksActivity",
             "io.github.keysnake.SnakeActivity",
+            "io.github.keygames.DinoActivity",
+            "io.github.keygames.FlappyActivity",
     };
     private static final int NONE = Integer.MIN_VALUE, EXIT = -1;
 
@@ -95,6 +97,8 @@ public final class GamesActivity extends Activity {
         r[0] = Math.max(0, getSharedPreferences("game2048", MODE_PRIVATE).getInt("best", 0));
         r[1] = bestAcrossLevels(getSharedPreferences("blocks", MODE_PRIVATE));
         r[2] = bestAcrossLevels(getSharedPreferences("snake", MODE_PRIVATE));
+        r[3] = Math.max(0, getSharedPreferences("dino", MODE_PRIVATE).getInt("best", 0));
+        r[4] = Math.max(0, getSharedPreferences("flappy", MODE_PRIVATE).getInt("best", 0));
         view.invalidate();
     }
 
@@ -118,7 +122,6 @@ public final class GamesActivity extends Activity {
         switch (code) {
             case KeyEvent.KEYCODE_DPAD_CENTER:
             case KeyEvent.KEYCODE_ENTER:
-            case KeyEvent.KEYCODE_5:
             case KeyEvent.KEYCODE_CALL:
             case KeyEvent.KEYCODE_MENU:
             case KeyEvent.KEYCODE_SOFT_LEFT:
@@ -126,6 +129,8 @@ public final class GamesActivity extends Activity {
             case KeyEvent.KEYCODE_1:
             case KeyEvent.KEYCODE_2:
             case KeyEvent.KEYCODE_3:
+            case KeyEvent.KEYCODE_4:
+            case KeyEvent.KEYCODE_5:
                 return code - KeyEvent.KEYCODE_1;
             case KeyEvent.KEYCODE_BACK:
             case KeyEvent.KEYCODE_SOFT_RIGHT:
